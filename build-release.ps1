@@ -23,7 +23,7 @@ if (Test-Path $out) { Remove-Item $out -Recurse -Force }
 New-Item -ItemType Directory $app | Out-Null
 
 Write-Host "1/4  Publishing (self-contained, win-x64)"
-dotnet publish "$root\DHKMeter.csproj" -c Release -r win-x64 --self-contained true `
+dotnet publish "$root\BDMeter.csproj" -c Release -r win-x64 --self-contained true `
     -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=false -p:EnableCompressionInSingleFile=true `
     -p:DebugType=none -p:Version=$Version -p:AssemblyVersion="${Version}.0" -p:FileVersion="${Version}.0" -o $app
 if ($LASTEXITCODE -ne 0) { throw "publish failed" }
