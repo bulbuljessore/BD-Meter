@@ -1,0 +1,40 @@
+# Publishing a new version:  git tag v1.1.0  &&  git push origin v1.1.0
+# This builds the installer, portable zip and MSIX, and creates the GitHub release.
+# Running copies of BD Meter then show "Update available" by themselves.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup -y --no-progress
+
+      - name: Build
+        shell: pwsh
+        run: |
+          $v = "${{ github.ref_name }}".TrimStart("v")
+          .\build-release.ps1 -Version $v
+
+      - name: Publish release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $files = Get-ChildItem release -File | Where-Object { $_.Extension -in ".exe", ".zip", ".msix" } | ForEach-Object FullName
+          $pre = if ("${{ github.ref_name }}" -match "-") { "--prerelease" } else { "" }
+          gh release create "${{ github.ref_name }}" @files --title "BD Meter ${{ github.ref_name }}" --generate-notes $pre
