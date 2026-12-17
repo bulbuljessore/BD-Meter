@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" width="96" alt="BD Meter logo">
+<img src="packaging/msix/Assets/Square150x150Logo.scale-200.png" width="96" alt="BD Meter logo">
 
 # BD Meter
 
@@ -14,7 +14,7 @@ A free network speed and data usage meter for Windows 10 and 11, made in Banglad
 
 **English** · [বাংলায় পড়ুন](#বাংলায়)
 
-<img src="docs/screenshots/light-overview.png" width="860" alt="BD Meter overview, light theme">
+<img src="packaging/store-screenshots/light-overview.png" width="860" alt="BD Meter overview, light theme">
 
 </div>
 
@@ -44,12 +44,12 @@ Windows 11 has no built-in taskbar speed meter, and most meters either show only
 
 <table>
 <tr>
-<td><img src="docs/screenshots/dark-overview.png" alt="Overview, dark theme"></td>
-<td><img src="docs/screenshots/light-reports.png" alt="Reports"></td>
+<td><img src="packaging/store-screenshots/dark-overview.png" alt="Overview, dark theme"></td>
+<td><img src="packaging/store-screenshots/light-reports.png" alt="Reports"></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/dark-limits.png" alt="Limits and forecast"></td>
-<td><img src="docs/screenshots/light-settings.png" alt="Settings"></td>
+<td><img src="packaging/store-screenshots/dark-limits.png" alt="Limits and forecast"></td>
+<td><img src="packaging/store-screenshots/light-settings.png" alt="Settings"></td>
 </tr>
 </table>
 
