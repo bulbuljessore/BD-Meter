@@ -12,7 +12,7 @@ namespace BDMeter;
 public static class UpdateCheck
 {
     /// <summary>Your GitHub "owner/repository". Set it once, before the first public build. While it still says OWNER, no check is made.</summary>
-    public const string Repo = "OWNER/bd-meter";
+    public const string Repo = "bulbuljessore/BD-Meter";
 
     public static Version Current { get; } = Assembly.GetExecutingAssembly().GetName().Version ?? new Version(1, 0, 0);
     public static string CurrentText => $"{Current.Major}.{Current.Minor}.{Current.Build}";

@@ -8,7 +8,7 @@
 
 A free network speed and data usage meter for Windows 10 and 11, made in Bangladesh.
 
-[![Latest release](https://img.shields.io/github/v/release/OWNER/bd-meter?color=006A4E&label=download)](https://github.com/OWNER/bd-meter/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/bulbuljessore/BD-Meter?color=006A4E&label=download)](https://github.com/bulbuljessore/BD-Meter/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-F42A41)](LICENSE)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-006A4E)
 
@@ -61,7 +61,7 @@ Windows 11 has no built-in taskbar speed meter, and most meters either show only
 | **Portable** `BDMeter-x.y.z-portable-win-x64.zip` | Unzip anywhere and run `BDMeter.exe`. Nothing is installed. |
 | **Microsoft Store** | Automatic updates. Link coming once the listing is live. |
 
-Get them from the [Releases page](https://github.com/OWNER/bd-meter/releases/latest). You don't need to install .NET; it is included.
+Get them from the [Releases page](https://github.com/bulbuljessore/BD-Meter/releases/latest). You don't need to install .NET; it is included.
 
 > **SmartScreen:** Windows may say "Windows protected your PC" for a new app that is not code-signed yet. Choose **More info → Run anyway**. The Store version doesn't show this.
 
@@ -110,11 +110,11 @@ dotnet build -c Release
    ```
 3. GitHub Actions builds the installer, zip and MSIX and publishes the release. People already using BD Meter see "Update available" within a day.
 
-Before the first release, set your repository in [`UpdateCheck.cs`](UpdateCheck.cs) (`Repo = "your-name/bd-meter"`).
+Before the first release, set your repository in [`UpdateCheck.cs`](UpdateCheck.cs) (`Repo = "bulbuljessore/BD-Meter"`).
 
 ## Contributing
 
-Bug reports and ideas are welcome in [Issues](https://github.com/OWNER/bd-meter/issues). Pull requests too: keep changes small, and say what you tested.
+Bug reports and ideas are welcome in [Issues](https://github.com/bulbuljessore/BD-Meter/issues). Pull requests too: keep changes small, and say what you tested.
 
 ## Licence
 
@@ -135,7 +135,7 @@ The bundled fonts (Inter, Fira Sans, Manrope, Plus Jakarta Sans, DM Sans, Figtre
 - শুধু হটস্পটের ডেটা গোনার সুবিধা (মোবাইল ডেটা বা শেয়ার করা সংযোগে কাজের)
 - লাইট, ডার্ক বা সিস্টেম থিম, আর ৮টি ফন্ট
 
-**কোনটা নামাবেন:** সাধারণভাবে ইনস্টল করতে `setup` ফাইল নিন (অ্যাডমিন অনুমতি লাগে না)। ইনস্টল না করে চালাতে `portable` zip খুলে `BDMeter.exe` চালান। নামাবেন [Releases](https://github.com/OWNER/bd-meter/releases/latest) পেজ থেকে।
+**কোনটা নামাবেন:** সাধারণভাবে ইনস্টল করতে `setup` ফাইল নিন (অ্যাডমিন অনুমতি লাগে না)। ইনস্টল না করে চালাতে `portable` zip খুলে `BDMeter.exe` চালান। নামাবেন [Releases](https://github.com/bulbuljessore/BD-Meter/releases/latest) পেজ থেকে।
 
 **নতুন ভার্সন:** নতুন ভার্সন এলে অ্যাপ নিজেই ট্রেতে জানাবে। ক্লিক করলে ডাউনলোড পেজ খুলবে।
 
